@@ -6,8 +6,9 @@ El programa construido representa un motor de generación de juegos que permite 
 similares a los de la revista Nikoli (https://en.wikipedia.org/wiki/Nikoli).  
 Estos se caracterizan por ocurrir en una grilla, en la que el jugador analiza la 
 información dada, y mediante conceptos matemáticos/lógicos básicos deduce la solución y la 
-completa en la grilla con formas simples (líneas, números y sombreado de celdas). 
-**V1.0: **Juegos soportados: Sudoku, Kakuro
+completa en la grilla con formas simples (líneas, números y sombreado de celdas).
+
+**V1.0:** Juegos soportados: **Sudoku** , **Kakuro**
 
 ### Propósito
 
