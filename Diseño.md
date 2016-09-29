@@ -17,11 +17,13 @@ El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
 
 ### Tablero
 Como ya se ha explicado anteriormente, el Modelo consta de un Tablero **GameBoard** que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
+
 _Nota_: Para la primera versión del Motor de Generación, se definió que las celdas puedan ser del tipo: **InputCell** (pueden modificarse por el usuario. Contienen un valor), **NullCell** (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y **FixedCell** (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego).
 Decidimos abstraer los tipos de Celdas mediante una Interfaz Celda para que el tablero solo trate con abstracciones y no con implementaciones de celdas. De esta manera, nos queda un modelo extensible para agregar nuevos tipos de celdas.
 
 ### Reglas
 Las reglas, como el nombre lo indica, son las encargadas de verificar que se cumplen todas las condiciones explicitadas sobre un Juego, para que el Usuario pueda ganar el mismo. Éstas están representadas por una abstracción **Rule**, y se define sobre un camino, llamado **Walk**, que es quien se encarga de devolver un conjunto de Celdas para que la Regla se chequee en base a las mismas.
+
 _Nota_: Para la primera versión del Motor de Generación, se definió que las Reglas puedan ser del tipo: 
 NoRepetitionRule (dado un conjunto de celdas, verifica que no haya ninguna repetición de las mismas), SumRule (dado un conjunto de celdas, y un objeto suma, verifica que la suma de los contenidos de las celdas no supere el valor de la suma)
 En el caso de los Walks, se definieron los siguientes tipos: **WalkRow** (dada una celda inicial, devuelve todas las celdas que se encuentren sobre su misma fila hasta que se encuentra un celda inválida), **WalkColum** (dada una celda inicial, devuelve todas las celdas que se encuentren sobre su misma columna hasta que se encuentra un celda inválida), **WalkRegion** (dada una celda inicial y una región devuelve todas las celdas que se encuentren sobre la región definida)
