@@ -11,7 +11,9 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 
 
 ## Diseño del Modelo
-Distinguimos dos módulos importantes dentro del modelo. Estos son: el Tablero junto con las Celdas y las Reglas junto con los Caminos
+Distinguimos dos módulos importantes dentro del modelo. Estos son: el Tablero junto con las Celdas y las Reglas junto con los Caminos.
+El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
+
 
 ### Tablero
 Como ya se ha explicado anteriormente, el Modelo consta de un Tablero **GameBoard** que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
@@ -27,9 +29,3 @@ En el caso de los Walks, se definieron los siguientes tipos: **WalkRow **(dada u
 Se decidió definir una Abstracción Regla para que el Tablero pueda depender sólo de abstracciones y no de implementaciones y de esta manera, poder chequear las mismas sin saber qué tipo de Regla está evaluando.
 En el caso de definir Caminos sobre los cuales la Regla se aplica, se tomó esta decisión para separar la idea de que una regla deba tener un sólo camino para recorrer, que sea predefinido. De esta manera, una Regla sólo depende de abstracciones y al querer utilizar un camino, puede recorrerlo sin saber de qué tipo es.
 
-
-### Flujo del Programa
-La idea del flujo del programa es: Al iniciar, desde el módulo principal se cargan los archivos de configuración y se crean las estructuras que permitirán jugar el juego: el **Tablero** junto con sus **Celdas**, la **Vista** y las **Reglas** con sus **Caminos** definidos.
-Luego, se permite que el **Usuario** realice jugadas, las cuales se ingresan en el tablero, este modifica la celda correspondiente y notifica a la **Vista** que se produjo un cambio en el **Modelo**. 
-Al completarse el tablero, éste chequea cada una de las reglas que posee y en caso que cada una de ellas se cumpla, se notifica al Usuario que ha ganado el juego.
-Para chequearse las reglas, éstas recorren un camino de celdas predefinido y chequean que la Regla se cumpla para ese conjunto de celdas.
