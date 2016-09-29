@@ -21,7 +21,10 @@ Decidimos abstraer los tipos de Celdas mediante una Interfaz Celda para que el t
 ### Reglas
 Las reglas, como el nombre lo indica, son las encargadas de verificar que se cumplen todas las condiciones explicitadas sobre un Juego, para que el Usuario pueda ganar el mismo. Éstas están representadas por una abstracción **Rule**, y se define sobre un camino, llamado **Walk**, que es quien se encarga de devolver un conjunto de Celdas para que la Regla se chequee en base a las mismas.
 _Nota_: Para la primera versión del Motor de Generación, se definió que las Reglas puedan ser del tipo: 
-NoRepetitionRule (), SumRule ()
+NoRepetitionRule (dado un conjunto de celdas, verifica que no haya ninguna repetición de las mismas), SumRule (dado un conjunto de celdas, y un objeto suma, verifica que la suma de los contenidos de las celdas no supere el valor de la suma)
+En el caso de los Walks, se definieron los siguientes tipos: WalkRow (dada una celda inicial, devuelve todas las celdas que se encuentren sobre su misma fila hasta que se encuentra un celda inválida), WalkColum (dada una celda inicial, devuelve todas las celdas que se encuentren sobre su misma columna hasta que se encuentra un celda inválida), WalkRegion (dada una celda inicial y una región devuelve todas las celdas que se encuentren sobre la región definida)
+
+
 
 
 ### Flujo del Programa
