@@ -1,7 +1,7 @@
 ## Diseño de Paquetes: MVC
 Para realizar el Diseño del **Motor de Generación** de Juegos del tipo "Nikoli" lo primero que se planteó fue utilizar el Patrón de Arquitectura: **MVC**. Esta consideración se realizó ya que al separar la **Vista** del **Controlador** y del **Modelo** se obtiene un mayor control sobre cada una de estas separando los conceptos y genera un desacoplamiento entre las mismas.
 En el siguiente Diagrama de Paquetes puede verse el diseño del Patrón aplicado sobre nuestra aplicación:
-
+[Diagrama de Paquetes](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-Paquetes)
 
 Como puede verse existe una clase **InputController** dentro del paquete Controller que es la encargada de realizar la interacción con el Usuario, recibiendo como entrada las jugadas que el usuario desea realizar.
 Este controlador es quién interactúa con el Tablero del Juego (**GameBoard**) realizando las jugadas (inserciones).
@@ -13,7 +13,7 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 ## Diseño del Modelo
 Distinguimos dos módulos importantes dentro del modelo. Estos son: el Tablero junto con las Celdas y las Reglas junto con los Caminos.
 El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
-
+[Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
 
 ### Tablero
 Como ya se ha explicado anteriormente, el Modelo consta de un Tablero **GameBoard** que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
