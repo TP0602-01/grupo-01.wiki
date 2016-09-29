@@ -31,3 +31,11 @@ En el caso de los Walks, se definieron los siguientes tipos: **WalkRow** (dada u
 Se decidió definir una Abstracción Regla para que el Tablero pueda depender sólo de abstracciones y no de implementaciones y de esta manera, poder chequear las mismas sin saber qué tipo de Regla está evaluando.
 En el caso de definir Caminos sobre los cuales la Regla se aplica, se tomó esta decisión para separar la idea de que una regla deba tener un sólo camino para recorrer, que sea predefinido. De esta manera, una Regla sólo depende de abstracciones y al querer utilizar un camino, puede recorrerlo sin saber de qué tipo es.
 
+### Factories
+Para la creación de los tipos de celdas de Vistas, de Celdas, de Reglas y de Caminos se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y caminos y otro con la estructura del tablero (celdas)).
+A partir de la información obtenida de los archivos, el juego utiliza el Patrón Factory Method para realizar la creación de las entidades mencionadas. De esta manera delegamos la responsabilidad de crear cada tipo de entidad al Factory y nos abstraemos de qué tipo manejamos
+
+
+## Diseño del Modelo
+La configuración de las vistas se lo pensó de la forma que cada tipo de celda posea un tipo de celda de vista que sepa cómo dibujarla, de esta manera el BoardView sólo trabaja con la abstracción Cell y con cada tipo de celda. Así queda un modelo extensible para agregar nuevos tipos de cekdas.
+Nota: Los tipos de celdas que se crearon son: DataCellView
