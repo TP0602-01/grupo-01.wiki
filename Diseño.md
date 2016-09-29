@@ -15,7 +15,17 @@ Distinguimos dos módulos importantes dentro del modelo. Estos son: el Tablero j
 
 ### Tablero
 Como ya se ha explicado anteriormente, el Modelo consta de un Tablero GameBoard que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
-_Nota_: Para la primera versión del Motor de Generación las celdas pueden ser del tipo: InputCell (pueden modificarse por el usuario. Contienen un valor), NullCell (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y FixedCell (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego).
+_Nota_: Para la primera versión del Motor de Generación, se definió que las celdas puedan ser del tipo: InputCell (pueden modificarse por el usuario. Contienen un valor), NullCell (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y FixedCell (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego).
 Decidimos abstraer los tipos de Celdas mediante una Interfaz Celda para que el tablero solo trate con abstracciones y no con implementaciones de celdas. De esta manera, nos queda un modelo extensible para agregar nuevos tipos de celdas.
 
 ### Reglas
+Las reglas, como el nombre lo indica, son las encargadas de verificar que se cumplen todas las condiciones explicitadas sobre un Juego, para que el Usuario pueda ganar el mismo. Éstas están representadas por una abstracción **Rule**, y se define sobre un camino, llamado **Walk**, que es quien se encarga de devolver un conjunto de Celdas para que la Regla se chequee en base a las mismas.
+_Nota_: Para la primera versión del Motor de Generación, se definió que las Reglas puedan ser del tipo: 
+NoRepetitionRule (), SumRule ()
+
+
+### Flujo del Programa
+La idea del flujo del programa es: Al iniciar, desde el módulo principal se cargan los archivos de configuración y se crean las estructuras que permitirán jugar el juego: el Tablero junto con sus celdas, la Vista y las Reglas con sus Caminos definidos.
+Luego, se permite que el Usuario realize jugadas, las cuales una vez que se ingresan en el tablero, este modifica la celda correspondiente y notifica a la Vista que se produjo un cambio en el Modelo. 
+Al completarse el tablero, éste chequea cada una de las reglas que posee y en caso que cada una de ellas se cumpla, se notifica al Usuario que ha ganado el juego.
+Para chequearse las reglas, éstas recorren un camino de celdas predefinido y chequean que la Regla se cumpla para ese conjunto de celdas.
