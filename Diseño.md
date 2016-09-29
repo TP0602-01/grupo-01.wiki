@@ -3,7 +3,7 @@ Para realizar el Diseño del **Motor de Generación** de Juegos del tipo "Nikoli
 En el siguiente Diagrama de Paquetes puede verse el diseño del Patrón aplicado sobre nuestra aplicación:
 [Diagrama de Paquetes](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-Paquetes)
 
-Como puede verse existe una clase **InputController** dentro del paquete Controller que es la encargada de realizar la interacción con el Usuario, recibiendo como entrada las jugadas que el usuario desea realizar.
+Como puede verse existe un **Controller** que es el encargado de realizar la interacción con el Usuario, recibiendo como entrada las jugadas que el usuario desea realizar.
 Este controlador es quién interactúa con el Tablero del Juego (**GameBoard**) realizando las jugadas (inserciones).
 
 Para realizar la interacción entre el modelo y la vista se decidió utilizar el Patrón de Diseño: **Observer**. Esta decisión se tomó para dejar que la Vista cambie sólo cuando el Modelo cambia. De esta forma, al realizarse alguna jugada (inserción en el Tablero del Modelo), este (que es del tipo Observable) notifica al Tablero de Vista (**BoardView**) (que es del tipo Observer).
