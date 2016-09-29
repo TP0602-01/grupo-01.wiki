@@ -2,20 +2,23 @@
 
 ## Introducción
 
+El programa construido representa un motor de generación de juegos que permite prototipar juegos 
+similares a los de la revista Nikoli (https://en.wikipedia.org/wiki/Nikoli).  
+Estos se caracterizan por ocurrir en una grilla, en la que el jugador analiza la 
+información dada, y mediante conceptos matemáticos/lógicos básicos deduce la solución y la 
+completa en la grilla con formas simples (líneas, números y sombreado de celdas). 
+**V1.0: **Juegos soportados: Sudoku, Kakuro
+
 ### Propósito
 
 Este Documento de Arquitectura de software presenta la arquitectura del motor de juegos para Nikoli Games a través de diferentes vistas, cada una de ellas ilustra un aspecto en particular del software desarrollado
 
 
 ### Alcance
+Dentro del documento podrá encontrarse:
+[Diseño](https://github.com/TP0602-01/grupo-01/wiki/Dise%C3%B1o)
 
-Entre las vistas anteriormente mencionadas se podran encontrar las siguientes:
-
-* Vista Lógica
-* Vista de Desarrollo
-* Vista de casos de uso
-* Vista de Procesos
-* Vista Física
+[Flujo del Programa](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa)
 
 ### Glosario
 
