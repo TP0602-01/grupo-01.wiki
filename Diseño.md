@@ -11,7 +11,11 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 
 
 ## Diseño del Modelo
+Distinguimos dos módulos importantes dentro del modelo. Estos son: el Tablero junto con las Celdas y las Reglas junto con los Caminos
 
 ### Tablero
 Como ya se ha explicado anteriormente, el Modelo consta de un Tablero GameBoard que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
-_Nota_: Para la primera versión del Motor de Generación las celdas pueden ser del tipo: InputCell (pueden modificarse por el usuario. Contienen un valor), NullCell (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y FixedCell (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego)
+_Nota_: Para la primera versión del Motor de Generación las celdas pueden ser del tipo: InputCell (pueden modificarse por el usuario. Contienen un valor), NullCell (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y FixedCell (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego).
+Decidimos abstraer los tipos de Celdas mediante una Interfaz Celda para que el tablero solo trate con abstracciones y no con implementaciones de celdas. De esta manera, nos queda un modelo extensible para agregar nuevos tipos de celdas.
+
+### Reglas
