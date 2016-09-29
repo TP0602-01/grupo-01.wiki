@@ -1,4 +1,4 @@
-# Diseño de Paquetes: MVC
+## Diseño de Paquetes: MVC
 Para realizar el Diseño del **Motor de Generación** de Juegos del tipo "Nikoli" lo primero que se planteó fue utilizar el Patrón de Arquitectura: **MVC**. Esta consideración se realizó ya que al separar la **Vista** del **Controlador** y del **Modelo** se obtiene un mayor control sobre cada una de estas separando los conceptos y genera un desacoplamiento entre las mismas.
 En el siguiente Diagrama de Paquetes puede verse el diseño del Patrón aplicado sobre nuestra aplicación:
 
@@ -11,3 +11,7 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 
 
 ## Diseño del Modelo
+
+### Tablero
+Como ya se ha explicado anteriormente, el Modelo consta de un Tablero GameBoard que contiene un conjunto de celdas, las cuales a su vez pueden ser de distintos tipos, y dependiendo de qué juego se desarrolle, se aplicarán una o más de ellas.
+_Nota_: Para la primera versión del Motor de Generación las celdas pueden ser del tipo: InputCell (pueden modificarse por el usuario. Contienen un valor), NullCell (representa un espacio ocupado dentro del tablero que no puede ser modificado y no carece de uso) y FixedCell (representa una celda que si bien no puede ser modificada es utilizada para definir las reglas del juego)
