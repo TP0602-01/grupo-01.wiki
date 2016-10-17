@@ -1,7 +1,16 @@
 ## Diseño de Paquetes: MVC
-
+Con respecto al diseño de paquetes a mas alto nivel y al utilizado en la version 1.0, podemos afirmar que ya que el diseño fue lo suficientemente extensible, fue utilizado completamente de la misma manera; por lo tanto, se sigue teniendo un modelo en el cual la Vista se encuentra separada del Modelo y tambien del Controlador utilizando el Diseño MVC. De esta forma, al igual que en la anterior version, al cambiar el modelo, utilizando el Patron Observer, la Vista es notificada de este cambio, mientras que el Controlador es quien realiza los cambios en el modelo.
 
 ## Diseño del Modelo
+Para encarar la nueva version del modelo, es necesario aclarar los problemas que se tuvieron en la primera version (1.0) y que llevaron a que se deba realizar otra version del modelo.
+Por ese motivo, resaltamos que el problema que mas repercusion tuvo en el modelo, fue el hecho de que el modelo planteado no era suficientemente generico, abierto a cambios y cerrado a extensiones. Esto pudimos verlo con claridad ya que al querer agregar un nuevo juego a la version 1.0, si bien se pudo terminarlo, llevo un tiempo prudente el cambio, se tuvieron que realizar varias modificaciones al codigo, quedando no tan presentable como antes de agregar el nuevo juego.
+En base a este problema se pensaron los siguientes cambios:
+
+1) En V1.0 se definieron los conjuntos a partir de Walks, donde, se indicaba una posicion inicial, una direccion y se recorrian las celdas del recorrido; luego, a partir de estas se aplicaban las reglas. En V2.0 la idea de Walk se elimino completamente; en lugar de eso se definio la idea de Conjuntos, en los que directamente se indican las celdas que estan incluidas en dicho conjunto y las Reglas se aplican sobre estos conjuntos (y no alreves como ocurria antes); mas adelante se profundizara esta idea.
+
+2) En V1.0 la entidad que contenia todas las reglas era el Tablero, que al mismo tiempo contenia todas las celdas y al mismo tiempo chequeaba que estas se cumplieran; por lo tanto, se decidio separar las responsabilidades de Tablero y se paso a tener una entidad llamada Game quien conoce al Tablero (que ahora solo es un conjunto de celdas), y contiene a todos los Conjuntos (por separado). Esta entidad tambien posee la responsabilidad de chequear si el juego ha terminado o no; mas adelante se profundizara esta idea.
+
+3) Otra de las cuestiones que notamos en la version 1.0 era que los conjuntos solo podian ser fijos y habia muchos juegos que no podian ser representados ya que dependian de conjuntos variables
 
 El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
 [Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
