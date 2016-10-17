@@ -9,7 +9,7 @@ información dada, y mediante conceptos matemáticos/lógicos básicos deduce la
 completa en la grilla con formas simples (líneas, números y sombreado de celdas).
 
 **V1.0:** Juegos soportados: **Sudoku** , **Kakuro**
-**V2.0:** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, Gokigen Naname**, **Slitherlink**, **Inshi no Heya **
+**V2.0:** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**
 
 ### Propósito
 
