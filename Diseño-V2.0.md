@@ -10,7 +10,7 @@ En base a este problema se pensaron los siguientes cambios:
 
 2) En V1.0 la entidad que contenia todas las reglas era el Tablero, que al mismo tiempo contenia todas las celdas y al mismo tiempo chequeaba que estas se cumplieran; por lo tanto, se decidio separar las responsabilidades de Tablero y se paso a tener una entidad llamada Game quien conoce al Tablero (que ahora solo es un conjunto de celdas), y contiene a todos los Conjuntos (por separado). Esta entidad tambien posee la responsabilidad de chequear si el juego ha terminado o no; mas adelante se profundizara esta idea.
 
-3) Otra de las cuestiones que notamos en la version 1.0 era que los conjuntos solo podian ser fijos y habia muchos juegos que no podian ser representados ya que dependian de conjuntos variables
+3) Otra de las cuestiones que notamos en la version 1.0 era que los conjuntos solo podian ser fijos y habia muchos juegos que no podian ser representados ya que dependian de conjuntos variables; por lo tanto, esto llevo a pensar a los conjuntos de otra manera. Los conjuntos de celdas, ahora, son representados con Grafos. Esta idea se tomo ya que la representancion de grafos como conjuntos de celdas agrega la extensibilidad de poder agregar nuevas celdas y nuevas uniones entre ellas, de esta forma, ademas pueden formarse recorridos por ejemplo (que podran ser utilizados en los nuevos juegos de esta version)
 
 El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
 [Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
