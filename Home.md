@@ -21,10 +21,12 @@ Dentro del documento podrá encontrarse:
 
 **Diseño**
 [V1.0](https://github.com/TP0602-01/grupo-01/wiki/Dise%C3%B1o)
+
 [V2.0](https://github.com/TP0602-01/grupo-01/wiki/Dise%C3%B1o)
 
 **Flujo del Programa**
 [V1.0](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa)
+
 [V2.0](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa)
 
 ### Glosario
