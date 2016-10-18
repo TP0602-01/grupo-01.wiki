@@ -1,0 +1,7 @@
+El flujo del Programa, para esta versión es parecido al anterior pero cambian algunas cuestiones generales.
+
+La idea del flujo del programa para la versión 2.0 es: Al iniciar, desde el módulo principal se cargan los archivos de configuración (estructura del tablero, conjuntos con reglas, información de linkeo de celdas y jugadas permitidas para validar con el usuario) y se crean las estructuras que permitirán jugar el juego: el Tablero junto con sus Celdas, la Vista y los Conjuntos Fijos con su Grafo y Reglas definidos. Tanto el Tablero con los Conjuntos son pasados por parámetro a un Game, que será quién controle el ingreso de las jugadas y sea responsable de chequear las Reglas.
+Luego, se permite que el Usuario realice jugadas, las cuales se ingresan en el tablero, modificando el contenido de la celda correspondiente y notificando a la Vista que se produjo un cambio en el Modelo (para que sea actualizada). 
+Al ingresarse cada jugada, se forman los Conjuntos Variables mediante el Linker y se chequean las Reglas de cada Conjunto. En caso que la jugada cause que haya más reglas inválidas de las que habían antes de ingresarse la jugada, entonces, invalida la jugada (se toma como jugada inválida).
+
+El Flujo del programa descripto puede verse en el siguiente diagrama: Diagrama de Flujo
