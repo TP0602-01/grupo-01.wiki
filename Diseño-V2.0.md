@@ -1,5 +1,6 @@
 ## Diseño de Paquetes: MVC
 Con respecto al diseño de paquetes a mas alto nivel y al utilizado en la versión 1.0, podemos afirmar que ya que el diseño fue lo suficientemente extensible, fue utilizado completamente de la misma manera; por lo tanto, se sigue teniendo un modelo en el cual la Vista se encuentra separada del Modelo y también del Controlador utilizando el Diseño MVC. De esta forma, al igual que en la anterior versión, al cambiar el modelo, utilizando el Patron Observer, la Vista es notificada de este cambio, mientras que el Controlador es quien realiza los cambios en el modelo.
+[Diagrama de Paquetes](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-Paquetes)
 
 ## Diseño del Modelo
 Para encarar la nueva versión del modelo, es necesario aclarar los problemas que se tuvieron en la primera versión (1.0) y que llevaron a que se deba realizar otra versión del modelo.
