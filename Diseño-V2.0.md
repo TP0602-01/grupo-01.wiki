@@ -1,16 +1,16 @@
 ## Diseño de Paquetes: MVC
-Con respecto al diseño de paquetes a mas alto nivel y al utilizado en la version 1.0, podemos afirmar que ya que el diseño fue lo suficientemente extensible, fue utilizado completamente de la misma manera; por lo tanto, se sigue teniendo un modelo en el cual la Vista se encuentra separada del Modelo y tambien del Controlador utilizando el Diseño MVC. De esta forma, al igual que en la anterior version, al cambiar el modelo, utilizando el Patron Observer, la Vista es notificada de este cambio, mientras que el Controlador es quien realiza los cambios en el modelo.
+Con respecto al diseño de paquetes a mas alto nivel y al utilizado en la versión 1.0, podemos afirmar que ya que el diseño fue lo suficientemente extensible, fue utilizado completamente de la misma manera; por lo tanto, se sigue teniendo un modelo en el cual la Vista se encuentra separada del Modelo y también del Controlador utilizando el Diseño MVC. De esta forma, al igual que en la anterior versión, al cambiar el modelo, utilizando el Patron Observer, la Vista es notificada de este cambio, mientras que el Controlador es quien realiza los cambios en el modelo.
 
 ## Diseño del Modelo
-Para encarar la nueva version del modelo, es necesario aclarar los problemas que se tuvieron en la primera version (1.0) y que llevaron a que se deba realizar otra version del modelo.
-Por ese motivo, resaltamos que el problema que mas repercusion tuvo en el modelo, fue el hecho de que el modelo planteado no era suficientemente generico, abierto a cambios y cerrado a extensiones. Esto pudimos verlo con claridad ya que al querer agregar un nuevo juego a la version 1.0, si bien se pudo terminarlo, llevo un tiempo prudente el cambio, se tuvieron que realizar varias modificaciones al codigo, quedando no tan presentable como antes de agregar el nuevo juego.
+Para encarar la nueva versión del modelo, es necesario aclarar los problemas que se tuvieron en la primera versión (1.0) y que llevaron a que se deba realizar otra versión del modelo.
+Por ese motivo, resaltamos que el problema que mas repercusión tuvo en el modelo, fue el hecho de que el modelo planteado no era suficientemente genérico, abierto a cambios y cerrado a extensiones. Esto pudimos verlo con claridad ya que al querer agregar un nuevo juego a la versión 1.0, si bien se pudo terminarlo, llevo un tiempo prudente el cambio, se tuvieron que realizar varias modificaciones al código, quedando no tan presentable como antes de agregar el nuevo juego.
 En base a este problema se pensaron los siguientes cambios:
 
-1) En V1.0 se definieron los conjuntos a partir de Walks, donde, se indicaba una posicion inicial, una direccion y se recorrian las celdas del recorrido; luego, a partir de estas se aplicaban las reglas. En V2.0 la idea de Walk se elimino completamente; en lugar de eso se definio la idea de Conjuntos, en los que directamente se indican las celdas que estan incluidas en dicho conjunto y las Reglas se aplican sobre estos conjuntos (y no alreves como ocurria antes); mas adelante se profundizara esta idea.
+1) En V1.0 se definieron los conjuntos a partir de Walks, donde, se indicaba una posición inicial, una dirección y se recorrían las celdas del recorrido; luego, a partir de estas se aplicaban las reglas. En V2.0 la idea de Walk se elimino completamente; en lugar de eso se definio la idea de Conjuntos, en los que directamente se indican las celdas que están incluidas en dicho conjunto y las Reglas se aplican sobre estos conjuntos (y no alreves como ocurría antes); mas adelante se profundizara esta idea.
 
-2) En V1.0 la entidad que contenia todas las reglas era el Tablero, que al mismo tiempo contenia todas las celdas y al mismo tiempo chequeaba que estas se cumplieran; por lo tanto, se decidio separar las responsabilidades de Tablero y se paso a tener una entidad llamada Game quien conoce al Tablero (que ahora solo es un conjunto de celdas), y contiene a todos los Conjuntos (por separado). Esta entidad tambien posee la responsabilidad de chequear si el juego ha terminado o no; mas adelante se profundizara esta idea.
+2) En V1.0 la entidad que contenía todas las reglas era el Tablero, que al mismo tiempo contenía todas las celdas y al mismo tiempo chequeaba que estas se cumplieran; por lo tanto, se decidió separar las responsabilidades de Tablero y se paso a tener una entidad llamada Game quien conoce al Tablero (que ahora solo es un conjunto de celdas), y contiene a todos los Conjuntos (por separado). Esta entidad también posee la responsabilidad de chequear si el juego ha terminado o no; mas adelante se profundizara esta idea.
 
-3) Otra de las cuestiones que notamos en la version 1.0 era que los conjuntos solo podian ser fijos y habia muchos juegos que no podian ser representados ya que dependian de conjuntos variables; por lo tanto, esto llevo a pensar a los conjuntos de otra manera. Los conjuntos de celdas, ahora, son representados con Grafos. Esta idea se tomo ya que la representancion de grafos como conjuntos de celdas agrega la extensibilidad de poder agregar nuevas celdas y nuevas uniones entre ellas, de esta forma, ademas pueden formarse recorridos por ejemplo (que podran ser utilizados en los nuevos juegos de esta version)
+3) Otra de las cuestiones que notamos en la versión 1.0 era que los conjuntos solo podían ser fijos y había muchos juegos que no podían ser representados ya que dependían de conjuntos variables; por lo tanto, esto llevo a pensar a los conjuntos de otra manera. Los conjuntos de celdas, ahora, son representados con Grafos. Esta idea se tomo ya que la representación de grafos como conjuntos de celdas agrega la extensibilidad de poder agregar nuevas celdas y nuevas uniones entre ellas, de esta forma, ademas pueden formarse recorridos por ejemplo (que podrán ser utilizados en los nuevos juegos de esta versión)
 
 El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
 [Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
@@ -31,12 +31,6 @@ Una de las entidades que se agregaron respecto a la versión anterior fue la ent
 
 ### Conjunto
 Esta fue otra de las entidades que se agregaron con respecto a la primera versión. Ahora un Conjunto contiene un Grafo de celdas y un conjunto de reglas a aplicar sobre ese Grafo. La idea de crear esta entidad fue la de abstraer la idea de que una regla contenga una lista de conjuntos a evaluar y cambiarla por la idea de que una regla en realidad sea una herramienta para saber si un conjunto es válido con respecto a esa regla o no y que la entidad Grafo, sólo sepa interpretar cómo están conectadas las celdas. De esta manera, al chequearse un Conjunto, se chequean todas las reglas que contiene para cierto Grafo de Celdas.
-
-
-
-
-### Factories
-
 
 
 ## Diseño de la Vista
