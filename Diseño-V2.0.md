@@ -14,7 +14,11 @@ En base a este problema se pensaron los siguientes cambios:
 
 El Diagrama de clases del mismo puede observarse en el siguiente diagrama:
 [Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
+CAMBIAR DIAGRAMA POR ACTUAL
 
+### Game
+Como ya se ha mencionado, el sistema utiliza una Clase Game que es quién controla que todas las reglas del juego se chequeen correctamente. Esto lo lleva a cabo cada vez que se realiza una jugada, ya que, luego de ingresar en el Tablero (Board) el valor ingresado por el usuario, Game actualiza lo que llamamos el Conjunto Variable (conjunto de celdas relacionadas entre si en forma de grafo que según el valor que ingresa el usuario en la celda permite formar una o más conexiones), y luego chequea que todos los conjuntos cumplan con las reglas que tienen asociadas. En caso que alguno no las cumpla, determina que el juego aún no se ha terminado y se vuelve a realizar una jugada.
+Lo que si se conservó con respecto a la versión 1.0 es que existe una entidad llamada GameLoop que mediante un 
 ### Tablero
 
 
