@@ -35,6 +35,3 @@ Esta fue otra de las entidades que se agregaron con respecto a la primera versi�
 
 ### Conjuntos Variables
 Como ya se ha mencionado, los conjuntos Fijos son aquellos conjuntos de celdas que son cargados de archivos y no cambian en tiempo de ejecución, pero aún ha quedado por mencionar qué son los Conjuntos Variables. Éstos, a diferencia de los Fijos, sí cambian en tiempo de ejecución y por ahora son utilizados para juegos como Country Road, Gokigen Naname y Slitherlink. En estos tipos de juegos, cuando el Usuario ingresa una jugada que cambia el valor de una celda, una estructura llamada (Linker) es responsable de determinar si ese valor ingresado en esa celda implica que ésta sea ingresada o sacada de un conjunto (se agregue una arista al Grafo entre la celda mencionada y alguna de sus vecinas); y ¿Cómo hace esto?. El Linker, posee toda la información de qué valor debe tener tal celda para ser linkeada con otra vecina. Esta información es cargada de un archivo, para que pueda ser genérica la creación de cada juego, es decir, sólo se deba indicar la información de Linkeo desde un archivo.
-
-## Diseño de la Vista
-La configuración de las vistas se lo pensó de la forma que...
