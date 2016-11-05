@@ -42,10 +42,14 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 ## Diseño de la Vista
 
 
-## Ventajas y Desventajas del Modelo
-
-
-## Cambios y modificaciones realizados desde el comienzo
-
 
 ## Conclusiones
+
+
+### Ventajas y Desventajas del Modelo
+
+
+### Cambios y modificaciones realizados desde el comienzo
+
+
+### Conclusiones
