@@ -10,7 +10,7 @@ completa en la grilla con formas simples (líneas, números y sombreado de celda
 
 **V1.0:** Juegos soportados: **Sudoku** , **Kakuro**
 **V2.0:** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**
-**V3.0 (Final):** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**, **AAAAAAAAAAAAAAAAA **, **AAAAAAAAAAAAAAAAAAA2 **
+**V3.0 (Final):** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**, **AAAAAAAAAAAAAAAAA**, **AAAAAAAAAAAAAAAAAAA2**
 
 ### Propósito
 
