@@ -10,6 +10,7 @@ completa en la grilla con formas simples (líneas, números y sombreado de celda
 
 **V1.0:** Juegos soportados: **Sudoku** , **Kakuro**
 **V2.0:** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**
+**V3.0 (Final):** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**, **AAAAAAAAAAAAAAAAA **, **AAAAAAAAAAAAAAAAAAA2 **
 
 ### Propósito
 
@@ -25,12 +26,16 @@ Dentro del documento podrá encontrarse:
 
 [V2.0](https://github.com/TP0602-01/grupo-01/wiki/Dise%C3%B1o)
 
+[V3.0 (Final)](https://github.com/TP0602-01/grupo-01/wiki/Dise%C3%B1o-Final)
+
 
 **Flujo del Programa**
 
 [V1.0](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa)
 
 [V2.0](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa)
+
+[V3.0 (Final)](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa-Final)
 
 ### Glosario
 
