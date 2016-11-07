@@ -27,14 +27,12 @@ Como ya se ha mencionado, el sistema utiliza una entidad Game que es quién perm
 El tablero se define como una matriz de celdas, al cuál se puede acceder a cada una de ellas y modificar su contenido. Éste es controlado por el Game para ingresar los valores en las celdas, y es inicializado por el GameParser (que carga el estado inicial de las mismas). 
 
 ### Celdas
-TIPOS DE CELDAS
+Las celdas se definen dentro del modelo como la únidad mínima que contiene información del tipo: posición (x, y dentro del tablero) y contenido y representa un nodo de un grafo, que puede estar linkeado a otras celdas. Éstas son utilizadas para definir conjuntos (conjuntos de celdas) y utilizadas para, a partir de su información contenida, determina si dicha celda debe estar linkeada a otra y para ser evaluada por las reglas.
 
 
 
 ### Reglas
-Las reglas son una de las entidadades más importantes del sistema. Éstas son cargadas desde un archivo y dependiendo del tipo que sea
-ahora las Reglas no contienen un conjunto a chequear, sino que éstas reciben por parámetro un Grafo de celdas para chequear, y según el tipo de regla, se chequeará el conjunto de celdas (grafo) de distinta manera.
-TIPOS DE REGLAS
+La idea de las reglas es simple e intuitiva, pero aún así son una de las entidadades más importantes del sistema. Éstas son cargadas desde un archivo y su función es evaluar si un conjunto de celdas cumple con la regla que se evalúa; para lo cual, como explicaremos más adelante existen distintos tipos de reglas.
 
 ### Grafo
 Una de las entidades que se agregaron respecto a la versión anterior fue la entidad Grafo. Esta representa un conocido Grafo, pero de celdas, en el que se encuentra toda la información de las conexiones entre celdas. La idea de crearla fue la de tener una entidad que represente un conjunto de celdas y defina un conjunto de conexiones entre las mismas; de esta manera se puede abstraerse de tener cualquier tipo de conjunto de celdas, no importa la posición que tenga en el tablero (así, se puede ver una gran diferencia con la versión anterior, dónde los conjuntos sólo se definían en Columnas, Filas o regiones cuadradas).
@@ -48,7 +46,8 @@ Como ya se ha mencionado, los conjuntos Fijos son aquellos conjuntos de celdas q
 ### Construccion de Reglas y Celdas: Factories
 Para la creación de los tipos de celdas de Vistas, de Celdas, de Reglas y de Caminos se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y caminos y otro con la estructura del tablero (celdas)).
 A partir de la información obtenida de los archivos, el juego utiliza el Patrón **Factory Method** para realizar la creación de las entidades mencionadas. De esta manera delegamos la responsabilidad de crear cada tipo de entidad al Factory y nos abstraemos de qué tipo manejamos
-
+TIPOS DE REGLAS
+TIPOS DE CELDAS
 
 ## Diseño de la Vista
 
