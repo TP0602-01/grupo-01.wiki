@@ -24,7 +24,7 @@ Como ya se ha mencionado, el sistema utiliza una entidad Game que es quién perm
 
 
 ### Tablero
-El tablero en este nuevo modelo pasó a ser sólo una representación física de las celdas, es decir es el encargado de guardar su estado, posición y valor. Este en controlado por el Game para ingresar los valores en las celdas, y es inicializado por el GameParser (que carga el estado inicial)
+El tablero se define como una matriz de celdas, al cuál se puede acceder a cada una de ellas y modificar su contenido. Éste es controlado por el Game para ingresar los valores en las celdas, y es inicializado por el GameParser (que carga el estado inicial de las mismas). 
 
 ### Celdas
 TIPOS DE CELDAS
@@ -32,7 +32,8 @@ TIPOS DE CELDAS
 
 
 ### Reglas
-Si bien la idea de Regla se mantuvo, ahora las Reglas no contienen un conjunto a chequear, sino que éstas reciben por parámetro un Grafo de celdas para chequear, y según el tipo de regla, se chequeará el conjunto de celdas (grafo) de distinta manera.
+Las reglas son una de las entidadades más importantes del sistema. Éstas son cargadas desde un archivo y dependiendo del tipo que sea
+ahora las Reglas no contienen un conjunto a chequear, sino que éstas reciben por parámetro un Grafo de celdas para chequear, y según el tipo de regla, se chequeará el conjunto de celdas (grafo) de distinta manera.
 TIPOS DE REGLAS
 
 ### Grafo
