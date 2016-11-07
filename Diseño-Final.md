@@ -29,25 +29,20 @@ El tablero se define como una matriz de celdas, al cuál se puede acceder a cada
 ### Celdas
 Las celdas se definen dentro del modelo como la únidad mínima que contiene información del tipo: posición (x, y dentro del tablero) y contenido y representa un nodo de un grafo, que puede estar linkeado a otras celdas. Éstas son utilizadas para definir conjuntos (conjuntos de celdas) y utilizadas para, a partir de su información contenida, determina si dicha celda debe estar linkeada a otra y para ser evaluada por las reglas.
 
-
-
 ### Reglas
 La idea de las reglas es simple e intuitiva, pero aún así son una de las entidadades más importantes del sistema. Éstas son cargadas desde un archivo y su función es evaluar si un conjunto de celdas cumple con la regla que se evalúa; para lo cual, como explicaremos más adelante existen distintos tipos de reglas.
 
 ### Grafo
-Una de las entidades que se agregaron respecto a la versión anterior fue la entidad Grafo. Esta representa un conocido Grafo, pero de celdas, en el que se encuentra toda la información de las conexiones entre celdas. La idea de crearla fue la de tener una entidad que represente un conjunto de celdas y defina un conjunto de conexiones entre las mismas; de esta manera se puede abstraerse de tener cualquier tipo de conjunto de celdas, no importa la posición que tenga en el tablero (así, se puede ver una gran diferencia con la versión anterior, dónde los conjuntos sólo se definían en Columnas, Filas o regiones cuadradas).
+Ésta entidad representa un conocido Grafo, pero de celdas, en el que se encuentra toda la información de las conexiones entre las misma; de esta manera cualquier tipo de regla que necesite conocer ésta información, sólo debe acceder al Grafo, que dadas sus características es representado por una sola entidad, por lo tanto el patrón de diseño que se utilizó para crearlo fue el de **Singletton**
 
 ### Conjunto
-Esta fue otra de las entidades que se agregaron con respecto a la primera versión. Ahora un Conjunto contiene un Grafo de celdas y un conjunto de reglas a aplicar sobre ese Grafo. La idea de crear esta entidad fue la de abstraer la idea de que una regla contenga una lista de conjuntos a evaluar y cambiarla por la idea de que una regla en realidad sea una herramienta para saber si un conjunto es válido con respecto a esa regla o no y que la entidad Grafo, sólo sepa interpretar cómo están conectadas las celdas. De esta manera, al chequearse un Conjunto, se chequean todas las reglas que contiene para cierto Grafo de Celdas.
-
-### Conjuntos Variables
-Como ya se ha mencionado, los conjuntos Fijos son aquellos conjuntos de celdas que son cargados de archivos y no cambian en tiempo de ejecución, pero aún ha quedado por mencionar qué son los Conjuntos Variables. Éstos, a diferencia de los Fijos, sí cambian en tiempo de ejecución y por ahora son utilizados para juegos como Country Road, Gokigen Naname y Slitherlink. En estos tipos de juegos, cuando el Usuario ingresa una jugada que cambia el valor de una celda, una estructura llamada (Linker) es responsable de determinar si ese valor ingresado en esa celda implica que ésta sea ingresada o sacada de un conjunto (se agregue una arista al Grafo entre la celda mencionada y alguna de sus vecinas); y ¿Cómo hace esto?. El Linker, posee toda la información de qué valor debe tener tal celda para ser linkeada con otra vecina. Esta información es cargada de un archivo, para que pueda ser genérica la creación de cada juego, es decir, sólo se deba indicar la información de Linkeo desde un archivo.
+Un Conjunto se define como una entidad que contiene una lista de celdas (a ser evaluadas) y una lista de reglas (que evaluarán la lista de celdas). 
+La idea de crear esta entidad fue la de abstraer la idea de que una regla contenga una lista de conjuntos a evaluar y cambiarla por la idea de que una regla en realidad sea una herramienta para saber si un conjunto es válido con respecto a esa regla o no. De esta manera, al chequearse un Conjunto, se chequean todas las reglas que contiene para ciertas Celdas.
 
 ### Construccion de Reglas y Celdas: Factories
-Para la creación de los tipos de celdas de Vistas, de Celdas, de Reglas y de Caminos se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y caminos y otro con la estructura del tablero (celdas)).
+Para la creación de los tipos de Celdas y de Reglas se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y otro con la estructura del tablero (celdas)).
 A partir de la información obtenida de los archivos, el juego utiliza el Patrón **Factory Method** para realizar la creación de las entidades mencionadas. De esta manera delegamos la responsabilidad de crear cada tipo de entidad al Factory y nos abstraemos de qué tipo manejamos
-TIPOS DE REGLAS
-TIPOS DE CELDAS
+
 
 ## Diseño de la Vista
 
