@@ -4,7 +4,8 @@ En el siguiente Diagrama de Paquetes puede verse el diseño del Patrón aplicado
 [Diagrama de Paquetes](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-Paquetes)
 
 Como puede verse existe un **Controller** que es el encargado de realizar la interacción con el Usuario, recibiendo como entrada las jugadas que el usuario desea realizar.
-Este controlador es quién interactúa con el Tablero del Juego (**GameBoard**) realizando las jugadas (inserciones).
+Este controlador es quién interactúa con el Juego (**Game**) realizando las jugadas (inserciones) e informando el estado de las mismas.
+En el modelo existe una entidad llamada GameLoop que mediante una clase llamada InputCellData permite ingresar y validar las jugadas que realiza el Usuario y luego éstas son ingresadas en el Modelo mediante el Game.
 
 Para realizar la interacción entre el modelo y la vista se decidió utilizar el Patrón de Diseño: **Observer**. Esta decisión se tomó para dejar que la Vista cambie sólo cuando el Modelo cambia. De esta forma, al realizarse alguna jugada (inserción en el Tablero del Modelo), este (que es del tipo Observable) notifica al Tablero de Vista (**BoardView**) (que es del tipo Observer).
 El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un conjunto de Celdas de Vista (**CellView**). Estas celdas tienen la propiedad de saber dibujar a una Celda del Modelo (**Cell**), por lo tanto, cuando se requiere que el tablero del Juego sea dibujado, BoardView recorre todo el conjunto de CellView que posee e indica a cada CellView que se dibuje.
@@ -16,8 +17,8 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 
 
 ### Game
-Como ya se ha mencionado, el sistema utiliza una Clase Game que es quién controla que todas las reglas del juego se chequeen correctamente. Esto lo lleva a cabo cada vez que se realiza una jugada, ya que, luego de ingresar en el Tablero (Board) el valor ingresado por el usuario, Game actualiza lo que llamamos el Conjunto Variable (conjunto de celdas relacionadas entre si en forma de grafo que según el valor que ingresa el usuario en la celda permite formar una o más conexiones), y luego chequea que todos los conjuntos cumplan con las reglas que tienen asociadas. En caso que alguno no las cumpla, determina que el juego aún no se ha terminado y se vuelve a realizar una jugada.
-Lo que si se conservó con respecto a la versión 1.0 es que existe una entidad llamada GameLoop que mediante una clase llamada InputCellData que permite ingresar y validar las jugadas que realiza el Usuario y luego éstas son ingresadas en el Modelo mediante el Game.
+Como ya se ha mencionado, el sistema utiliza una entidad Game que es quién permite ingresar las jugadas del usuario y controla que todas las reglas del juego se chequeen correctamente. Esto lo lleva a cabo cada vez que se realiza una jugada, ya que, luego de ingresar en el Tablero (Board) el valor ingresado por el usuario, Game actualiza lo que llamamos el Linker (conjunto de celdas relacionadas entre si en forma de grafo que según el valor que ingresa el usuario en la celda permite formar una o más conexiones), y luego chequea que todos los conjuntos cumplan con las reglas que tienen asociadas. En caso que alguno no las cumpla, determina que el juego aún no se ha terminado y se vuelve a realizar una jugada.
+
  
 ### Link Manager
 
@@ -51,6 +52,8 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 ## Diseño de la Vista
 
 
+## Test
+Una de las funcionalidades que vale la pena destacar es que cuando un usuario realiza una jugada, el Controlador guarda la misma en un archivo con el estado de la ejecución de la misma y un número indicando su jugada. Esto resultó de mucha utilidad ya que, al tener como resultado de la ejecución de jugadas un archivo con las mismas, la tarea de testear el resultado fue más sencilla.
 
 ## Conclusiones
 
