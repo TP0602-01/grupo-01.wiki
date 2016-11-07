@@ -48,15 +48,13 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 
 
 ## Test
-Una de las funcionalidades que vale la pena destacar es que cuando un usuario realiza una jugada, el Controlador guarda la misma en un archivo con el estado de la ejecución de la misma y un número indicando su jugada. Esto resultó de mucha utilidad ya que, al tener como resultado de la ejecución de jugadas un archivo con las mismas, la tarea de testear el resultado fue más sencilla.
+Dentro de los objetivos del trabajo práctico, uno de los que más priorizamos fueron los Test. Consideramos que tener todo el sistema suficientemente testeado, además de indicar un parámetro de calidad sobre el sistema, es de gran ayuda cuando se necesitan realizar cambios, ya que, al tener un ambiente testeado y realizar cambios, correr los test y verificar que sigan siendo válidos es un excelente parámetro para determinar si el cambio fue válido o no.
+Por lo tanto, para realzar test, no solo utilizamos test unitarios sobre todas las clases, sino que además se realizaron test de integración sobre cada uno de los juegos que se decidió implementar. De esta manera se logró obtener un **90% de code coverage** , lo cuál es un buen parámetro para estimar que el sistema funciona correctamente.
+Además, una de las funcionalidades que vale la pena destacar es que cuando un usuario realiza una jugada, el Controlador guarda la misma en un archivo con el estado de la ejecución de la misma y un número indicando su jugada. Esto resultó de mucha utilidad ya que, al tener como resultado de la ejecución de jugadas un archivo con las mismas, la tarea de testear el resultado fue más sencilla.
 
 ## Conclusiones
 
 
 ### Ventajas y Desventajas del Modelo
-
-
-### Cambios y modificaciones realizados desde el comienzo
-
 
 ### Conclusiones
