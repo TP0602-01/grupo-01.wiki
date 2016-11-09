@@ -1,4 +1,4 @@
-## Motor de Juego para Nikoli Games
+## Motor de Juegos para Nikoli Games
 
 ## Introducción
 
