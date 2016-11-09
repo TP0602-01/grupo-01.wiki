@@ -4,6 +4,7 @@ A continuación se describirán los juegos que son actualmente soportados por el
 #Sudoku
 
 **Tablero Ejemplo:**
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Sudoku-by-L2G-20050714_solution.svg/250px-Sudoku-by-L2G-20050714_solution.svg.png)
 
 **Reglas **
@@ -18,6 +19,7 @@ Hay que completar las casillas vacías con un solo número del 1 al 9, teniendo 
 #Kakuro
 
 **Tablero Ejemplo:**
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Kakuro_black_box_solution.svg/250px-Kakuro_black_box_solution.svg.png)
 **Reglas **
 
@@ -30,6 +32,7 @@ Hay que completar las casillas vacías con números del 1 al 9, teniendo en cuen
 #Country Road
 
 **Tablero Ejemplo:**
+
 ![](http://1.bp.blogspot.com/-pqG5rJC6z8E/TnjJ_NqijJI/AAAAAAAAADM/lAG2eyTjVgI/s1600/Country%2BRoad%2BEx.png)
 
 **Reglas **
@@ -44,7 +47,8 @@ Dibujar un circuito que vaya horizontal o verticalmente entre los centros de las
 #Gokigen Naname
 
 **Tablero Ejemplo:**
-![](https://www.google.com.ar/imgres?imgurl=http%3A%2F%2Fwww.curiouscheetah.com%2FContent%2FPuzzleImages%2FGokigen_solution.jpg&imgrefurl=http%3A%2F%2Fwww.curiouscheetah.com%2FMuseum%2FPuzzle%2FGokigen&docid=TFPnEBOt0qdrSM&tbnid=h1x1f2OdrLs8BM%3A&vet=1&w=300&h=300&itg=1&bih=595&biw=1183&ved=0ahUKEwiZ4_X4zJrQAhXLiJAKHZTwCVQQMwgsKBMwEw&iact=mrc&uact=8)
+
+![](http://acm.tju.edu.cn/toj/3450_game.jpg)
 
 **Reglas **
 
@@ -53,6 +57,7 @@ Dibujar un circuito que vaya horizontal o verticalmente entre los centros de las
 #Slitherlink
 
 **Tablero Ejemplo:**
+
 ![](https://upload.wikimedia.org/wikipedia/commons/8/88/Slitherlink-answer.png)
 
 **Reglas **
@@ -64,6 +69,8 @@ Dibujar un circuito sobre los bordes de las celdas, de modo que las celdas numer
 #Inshi no Heya
 
 **Tablero Ejemplo:**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Solved_Inshi_No_Heya_grid.png/220px-Solved_Inshi_No_Heya_grid.png)
 
 **Reglas **
 
