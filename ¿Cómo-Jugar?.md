@@ -16,4 +16,4 @@ Para Jugar se deberá:
 1. stop (para detener el juego. El mismo se dará por perdido)
 
 * Además en la vista principal se podrán ver las jugadas válidas que el usuario puede realizar. En caso de no cumplir alguna, se informará de dicho error.
-
+* En caso de que el Usuario realice una jugada que viole más de 2 conjuntos de los que en la anterior jugada se violaban, la jugada se determina inválida.
