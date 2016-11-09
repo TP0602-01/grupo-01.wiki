@@ -12,6 +12,9 @@ completa en la grilla con formas simples (líneas, números y sombreado de celda
 **V2.0:** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**
 **V3.0 (Final):** Juegos soportados: **Sudoku** , **Kakuro**, **Country Road**, **Gokigen Naname**, **Slitherlink**, **Inshi no Heya**, **AAAAAAAAAAAAAAAAA**, **AAAAAAAAAAAAAAAAAAA2**
 
+La explicación de los mismos se encuentra en el siguiente link: 
+[Guía de Juegos](https://github.com/TP0602-01/grupo-01/wiki/Gu%C3%ADa-de-Juegos)
+
 ### Propósito
 
 Este Documento de Arquitectura de software presenta la arquitectura del motor de juegos para Nikoli Games a través de diferentes vistas, cada una de ellas ilustra un aspecto en particular del software desarrollado
@@ -19,6 +22,11 @@ Este Documento de Arquitectura de software presenta la arquitectura del motor de
 
 ### Alcance
 Dentro del documento podrá encontrarse:
+
+**¿Cómo Jugar?**
+
+[Guía para jugar](https://github.com/TP0602-01/grupo-01/wiki/%C2%BFC%C3%B3mo-Jugar%3F)
+
 
 **Diseño**
 
