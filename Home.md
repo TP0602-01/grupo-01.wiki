@@ -45,6 +45,4 @@ Dentro del documento podrá encontrarse:
 
 [V3.0 (Final)](https://github.com/TP0602-01/grupo-01/wiki/Flujo-del-Programa-Final)
 
-### Glosario
-
 
