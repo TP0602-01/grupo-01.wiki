@@ -2,6 +2,7 @@ A continuación se describirán los juegos que son actualmente soportados por el
 
 
 ***Sudoku***
+
 Tablero Ejemplo:
 
 Reglas 
@@ -11,6 +12,7 @@ Hay que completar las casillas vacías con un solo número del 1 al 9, teniendo 
 * En una misma región no puede haber números repetidos. 
 
 ***Kakuro***
+
 Tablero Ejemplo:
 
 Reglas 
@@ -19,6 +21,7 @@ Hay que completar las casillas vacías con números del 1 al 9, teniendo en cuen
 * No se puede repetir un mismo número en una suma ya sea por fila o columna. 
 
 ***Country Road***
+
 Tablero Ejemplo:
 
 Reglas 
@@ -28,6 +31,7 @@ Dibujar un circuito que vaya horizontal o verticalmente entre los centros de las
 * Si deja celdas contiguas sin visitar, estas pertenecen a la misma región.
 
 ***Gokigen Naname***
+
 Tablero Ejemplo:
 
 Reglas 
@@ -36,11 +40,16 @@ Reglas
 Tablero Ejemplo:
 
 Reglas 
+Dibujar un circuito sobre los bordes de las celdas, de modo que las celdas numeradas tienen tantos bordes en el circuito como su valor.
 
-***Inshi no Heya***
+*Inshi no Heya*
+
 Tablero Ejemplo:
 
 Reglas 
+* Completar cada celda con líneas diagonales.
+* Los números indican cuántas líneas tocan a ese número.
+* Las líneas no pueden formar ningún circuito.
 
 ***AAAAAAAAAAAAAAAAA***
 
