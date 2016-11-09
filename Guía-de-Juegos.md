@@ -77,7 +77,8 @@ Dibujar un circuito sobre los bordes de las celdas, de modo que las celdas numer
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Solved_Inshi_No_Heya_grid.png/220px-Solved_Inshi_No_Heya_grid.png)
 
 **Reglas**
-
+* La multiplicación de los números de cada “room” debe ser igual al pequeño número en la esquina superior izquierda de cada “room”
+* Un número no puede repetirse en una misma fila o columna
 
 #AAAAAAAAAAAAAAAAA
 
