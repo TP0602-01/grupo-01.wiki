@@ -46,12 +46,23 @@ Input Cell Data llamamos a la entidad que se encarga de leer una jugada realizad
 Para la creación de los tipos de Celdas y de Reglas se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y otro con la estructura del tablero (celdas)).
 A partir de la información obtenida de los archivos, el juego utiliza el Patrón **Factory Method** para realizar la creación de las entidades mencionadas. De esta manera delegamos la responsabilidad de crear cada tipo de entidad al Factory y nos abstraemos de qué tipo manejamos
 
-
-### Linker
-
 ### LinkingTable
+La estructura de esta tabla es:
+(rowOffset, colOffset) | originToken | destinationToken 
+Cada entrada de la tabla indica: si al pararse en una determinada posición y moviéndose en el offset indicado por la tabla, si el "token" de la posición inicial y el "token" de la posición a la que se movió coinciden con un registro de la tabla entonces se puede agregar un link del origen al destino.
 
 ### LinkingSymbolTable
+La estructura de esta tabla es:
+símbolo | [lista de Tokens]
+Cada entrada indica los "tokens" que contiene un determinado símbolo.
+
+### Linker
+El Linker es el encargado de determinar si dos celdas deben ser linkeadas a partir de su data.
+Para determinarlo utiliza la LinkingSymbolTable y LinkingTable.
+
+
+
+
 
 
 ## Diseño de la Vista
