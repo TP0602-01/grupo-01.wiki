@@ -57,6 +57,9 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 ## Diseño de la Vista
 [Diagrama de Vista](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-Vista-Final)
 
+El diseño de la vista consistió basicamente en una serie de representaciones de las clases del modelo ( celdas, links y sets de celdas ) los cuales fueron especificados en dos archivos de configuracion en formato json y que, con la ayuda de la libreria grafica swing, se dibujan en la pantalla. La representación de las celdas actua como un contenedor de componentes que especifican y ademas tienen la logica de qué debe ser dibujado (borde, dato o constante).
+
+Por cuestiones de flexibilidad, los archivos con los cuales se genera la vista son independientes de los de configuración del modelo, por lo es muy importante el mantener la coherencia entre ellos.
 
 ## Test
 Dentro de los objetivos del trabajo práctico, uno de los que más priorizamos fueron los Test. Consideramos que tener todo el sistema suficientemente testeado, además de indicar un parámetro de calidad sobre el sistema, es de gran ayuda cuando se necesitan realizar cambios, ya que, al tener un ambiente testeado y realizar cambios, correr los test y verificar que sigan siendo válidos es un excelente parámetro para determinar si el cambio fue válido o no.
