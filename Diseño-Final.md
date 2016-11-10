@@ -13,7 +13,7 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 
 ## Diseño del Modelo
 
-[Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
+[Diagrama de Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-Modelo-Final)
 
 
 ### Juego (Game)
@@ -54,6 +54,7 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 
 
 ## Diseño de la Vista
+[Diagrama de Vista](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-Vista-Final)
 
 
 ## Test
