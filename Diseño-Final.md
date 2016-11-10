@@ -6,6 +6,7 @@ En el siguiente Diagrama de Paquetes puede verse el diseño del Patrón aplicado
 Como puede verse existe un **Controller** que es el encargado de realizar la interacción con el Usuario, recibiendo como entrada las jugadas que el usuario desea realizar.
 Este controlador es quién interactúa con el Juego (**Game**) realizando las jugadas (inserciones) e informando el estado de las mismas.
 En el modelo existe una entidad llamada GameLoop que mediante una clase llamada InputCellData permite ingresar y validar las jugadas que realiza el Usuario y luego éstas son ingresadas en el Modelo mediante el Game.
+[Diagrama de Controlador](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-Controlador-Final)
 
 Para realizar la interacción entre el modelo y la vista se decidió utilizar el Patrón de Diseño: **Observer**. Esta decisión se tomó para dejar que la Vista cambie sólo cuando el Modelo cambia. De esta forma, al realizarse alguna jugada (inserción en el Tablero del Modelo), este (que es del tipo Observable) notifica al Tablero de Vista (**BoardView**) (que es del tipo Observer).
 El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un conjunto de Celdas de Vista (**CellView**). Estas celdas tienen la propiedad de saber dibujar a una Celda del Modelo (**Cell**), por lo tanto, cuando se requiere que el tablero del Juego sea dibujado, BoardView recorre todo el conjunto de CellView que posee e indica a cada CellView que se dibuje.
