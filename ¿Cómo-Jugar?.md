@@ -5,10 +5,11 @@ Para compilar el proyecto y poder jugarlo se debe:
 * Descargar Gradle en su versión más reciente.
 * Situarse en la carpeta principal del Proyecto.
 * Ejecutar el comando por consola: gradle build
-* Luego, se compilará el proyecto y ejecutando sólo el archivo generado en el punto anterior se podrá jugar a los Juegos desarrolados.
+* Luego, se compilará el proyecto se generará el archivo ejecutable del juego (lo llamaremos archivoGenerado)
+* También se puede utilizar InteliJ y clonar el proyecto dentro del mismo (indicando que se compilará con Gradle), y dirigiéndose a View -> Tool Windows -> Gradle y seleccionando Gradle.build dentro de la ventana se compilará el proyecto y ejecutando el Sistema desde la clase Main también se podrá jugar.
 
 Para Jugar se deberá:
-* Como se ha explicado en el punto 5 se deberá ejecutar el archivo: ./ (con el nombre del juego que se desee jugar como único parámetro).
+* Para jugar a los Juegos desarrolados se deberá ejecutar el archivo: ./archivoGenerado (con el nombre del juego que se desee jugar como único parámetro).
 * Ejecutar una jugada del tipo:
 
 1. play x y content  (donde x e y es la posición de la celda en el tablero y content es el contenido de la misma)
