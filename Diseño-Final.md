@@ -48,12 +48,16 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 
 ### LinkingTable
 La estructura de esta tabla es:
+
 (rowOffset, colOffset) | originToken | destinationToken 
+
 Cada entrada de la tabla indica: si al pararse en una determinada posición y moviéndose en el offset indicado por la tabla, si el "token" de la posición inicial y el "token" de la posición a la que se movió coinciden con un registro de la tabla entonces se puede agregar un link del origen al destino.
 
 ### LinkingSymbolTable
 La estructura de esta tabla es:
+
 símbolo | [lista de Tokens]
+
 Cada entrada indica los "tokens" que contiene un determinado símbolo.
 
 ### Linker
