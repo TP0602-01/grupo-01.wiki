@@ -16,32 +16,37 @@ El Tablero de Vista es quien se encargar de dibujar el tablero, a partir de un c
 [Diagrama de Clases: Modelo](https://github.com/TP0602-01/grupo-01/wiki/Diagrama-de-clases:-Modelo)
 
 
-### Game
+### Juego (Game)
 Como ya se ha mencionado, el sistema utiliza una entidad Game que es quién permite ingresar las jugadas del usuario y controla que todas las reglas del juego se chequeen correctamente. Esto lo lleva a cabo cada vez que se realiza una jugada, ya que, luego de ingresar en el Tablero (Board) el valor ingresado por el usuario, Game actualiza lo que llamamos el Linker (conjunto de celdas relacionadas entre si en forma de grafo que según el valor que ingresa el usuario en la celda permite formar una o más conexiones), y luego chequea que todos los conjuntos cumplan con las reglas que tienen asociadas. En caso que alguno no las cumpla, determina que el juego aún no se ha terminado y se vuelve a realizar una jugada.
 
- 
-### Link Manager
-
-
-### Tablero
+### Tablero (GameBoard)
 El tablero se define como una matriz de celdas, al cuál se puede acceder a cada una de ellas y modificar su contenido. Éste es controlado por el Game para ingresar los valores en las celdas, y es inicializado por el GameParser (que carga el estado inicial de las mismas). 
 
-### Celdas
+### Celdas (Cell)
 Las celdas se definen dentro del modelo como la únidad mínima que contiene información del tipo: posición (x, y dentro del tablero) y contenido y representa un nodo de un grafo, que puede estar linkeado a otras celdas. Éstas son utilizadas para definir conjuntos (conjuntos de celdas) y utilizadas para, a partir de su información contenida, determina si dicha celda debe estar linkeada a otra y para ser evaluada por las reglas.
 
-### Reglas
+### Reglas (Rules)
 La idea de las reglas es simple e intuitiva, pero aún así son una de las entidadades más importantes del sistema. Éstas son cargadas desde un archivo y su función es evaluar si un conjunto de celdas cumple con la regla que se evalúa; para lo cual, como explicaremos más adelante existen distintos tipos de reglas.
 
-### Grafo
+### Grafo (Graph)
 Ésta entidad representa un conocido Grafo, pero de celdas, en el que se encuentra toda la información de las conexiones entre las misma; de esta manera cualquier tipo de regla que necesite conocer ésta información, sólo debe acceder al Grafo, que dadas sus características es representado por una sola entidad, por lo tanto el patrón de diseño que se utilizó para crearlo fue el de **Singletton**
 
-### Conjunto
+### Conjunto (Set)
 Un Conjunto se define como una entidad que contiene una lista de celdas (a ser evaluadas) y una lista de reglas (que evaluarán la lista de celdas). 
 La idea de crear esta entidad fue la de abstraer la idea de que una regla contenga una lista de conjuntos a evaluar y cambiarla por la idea de que una regla en realidad sea una herramienta para saber si un conjunto es válido con respecto a esa regla o no. De esta manera, al chequearse un Conjunto, se chequean todas las reglas que contiene para ciertas Celdas.
+
+### Jugada (Play)
+Una jugada se define como una posición x, y en el Tablero y el contenido de la celda en esa posición.
+
+### InputCellData
+Input Cell Data llamamos a la entidad que se encarga de leer una jugada realizada por el Usuario y parsearla de tal manera que se pueda procesar luego por el GameLoop y el Game.
 
 ### Construccion de Reglas y Celdas: Factories
 Para la creación de los tipos de Celdas y de Reglas se estableció que los mismos sean cargados desde dos archivos distintos (uno con reglas y otro con la estructura del tablero (celdas)).
 A partir de la información obtenida de los archivos, el juego utiliza el Patrón **Factory Method** para realizar la creación de las entidades mencionadas. De esta manera delegamos la responsabilidad de crear cada tipo de entidad al Factory y nos abstraemos de qué tipo manejamos
+
+
+### Linker
 
 
 ## Diseño de la Vista
