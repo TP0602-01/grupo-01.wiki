@@ -57,4 +57,10 @@ Además, una de las funcionalidades que vale la pena destacar es que cuando un u
 
 ### Ventajas y Desventajas del Modelo
 
+
 ### Conclusiones
+Las conclusiones que podemos sacar luego de haber realizado el sistema detallado en sus tres etapas son las siguientes:
+
+Si bien las ideas para resolver los problemas en cada iteración fueron muchas y muy variadas, luego de haberlas pensado y repensado elegimos soluciones que se adelantaban a los objetivos que se nos plateaban. Por ejemplo: en la primera iteración decidimos incorporar la idea de Walks en lugar de utilizar la idea de Conjuntos de celdas definidos. Esta idea apresurada que se tomó en un principio nos trajo muchos problemas, ya que si bien la pensado a futuro además de que debiera cumplir con los objetivos, al ir agregando nuevos Juegos al Sistema nos dimos cuenta que la idea de Walk y el modelo en base a la misma no era extensible, y por lo tanto tuvimos que modificar el diseño nuevamente. 
+
+Esto consideramos que ocurrió por haber tomado una decisión apresurada que superaba los objetivos del momento y por lo tanto aprendimos que si bien está bueno siempre pensar en el futuro para realizar un diseño, no está bueno basar todo el modelo presente en cambios y metas que ni siquiera se saben si van a ocurrir o no; por lo tanto es mejor no extenderse demasiado de la solución que se pide.
