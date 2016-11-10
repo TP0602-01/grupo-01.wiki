@@ -97,7 +97,16 @@ En el tablero de ejemplo, vemos que la tercera fila está marcada con una secuen
 #Kitanori
 
 Este juego es un hijo del Sudoko Y Kakuro. Por ende las reglas son bastantes parecidas. Existen 2 grupos de colores, el negro y el blanco.
+
 **Tablero Ejemplo:**
+
 ![](https://s14.postimg.org/45v93i2gh/kitaroni.png)
 
 **Reglas**
++ La regla de sumatoria del estilo Kakuro son igual, se aplica hacia la derecha y abajo, pero con 2 variantes:
+
+  + La regla sólo se aplica en las celdas del mismo color
+  + La celda en la que se visualiza la regla, también es una celda donde se inserta un número, a diferencia del Kakuro,esta no formaba parte de la regla.
++ No se pueden repetir números tanto en la misma fila como columna, como tampoco en los conjuntos del mismo color.
+
+En la imagen vemos un ejemplo de cómo sería el tablero, en la posición 1,1 tenemos la regla 17|21, eso quiere decir que de las celdas que se encuentra hacia la columna->abajo contado lo que haya en la celda 1,1 tiene que sumar 17 y qué hacia la fila->derecha de la celda tiene que sumar 21. 
