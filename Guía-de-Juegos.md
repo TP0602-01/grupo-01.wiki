@@ -94,4 +94,10 @@ En cada fila y columna se indica una secuencia de números.
 
 En el tablero de ejemplo, vemos que la tercera fila está marcada con una secuencia "4 2 2", y que la solución tiene tres grupos de celdas pintadas: el primero tiene 4 celdas, el segundo 2, y el tercero 2.
 
-#AAAAAAAAAAAAAAAAAAA2
+#Kitanori
+
+Este juego es un hijo del Sudoko Y Kakuro. Por ende las reglas son bastantes parecidas. Existen 2 grupos de colores, el negro y el blanco.
+**Tablero Ejemplo:**
+[kitaroni.png](https://postimg.org/image/qukg32ju5/)
+
+**Reglas**
