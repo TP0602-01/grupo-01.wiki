@@ -84,9 +84,14 @@ Dibujar un circuito sobre los bordes de las celdas, de modo que las celdas numer
 
 **Tablero Ejemplo:**
 
-![]()
+![](http://www.conceptispuzzles.com/picture/12/2403.jpg)
 
 **Reglas**
-* 
+
+En cada fila y columna se indica una secuencia de números. 
+ * La cantidad de números indica cuántos grupos de celdas consecutivas tienen que ser pintados. 
+ * El valor de cada número indica la longitud de cada grupo, en orden izquierda->derecha o arriba->abajo, según corresponda.
+
+En el tablero de ejemplo, vemos que la tercera fila está marcada con una secuencia "4 2 2", y que la solución tiene tres grupos de celdas pintadas: el primero tiene 4 celdas, el segundo 2, y el tercero 2.
 
 #AAAAAAAAAAAAAAAAAAA2
