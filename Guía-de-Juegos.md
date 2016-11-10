@@ -98,6 +98,6 @@ En el tablero de ejemplo, vemos que la tercera fila está marcada con una secuen
 
 Este juego es un hijo del Sudoko Y Kakuro. Por ende las reglas son bastantes parecidas. Existen 2 grupos de colores, el negro y el blanco.
 **Tablero Ejemplo:**
-[kitaroni.png](https://postimg.org/image/qukg32ju5/)
+![](https://s14.postimg.org/45v93i2gh/kitaroni.png)
 
 **Reglas**
