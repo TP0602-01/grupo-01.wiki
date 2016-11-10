@@ -53,12 +53,6 @@ Por lo tanto, para realzar test, no solo utilizamos test unitarios sobre todas l
 Además, una de las funcionalidades que vale la pena destacar es que cuando un usuario realiza una jugada, el Controlador guarda la misma en un archivo con el estado de la ejecución de la misma y un número indicando su jugada. Esto resultó de mucha utilidad ya que, al tener como resultado de la ejecución de jugadas un archivo con las mismas, la tarea de testear el resultado fue más sencilla.
 
 ## Conclusiones
-
-
-### Ventajas y Desventajas del Modelo
-
-
-### Conclusiones
 Las conclusiones que podemos sacar luego de haber realizado el sistema detallado en sus tres etapas son las siguientes:
 
 Si bien las ideas para resolver los problemas en cada iteración fueron muchas y muy variadas, luego de haberlas pensado y repensado elegimos soluciones que se adelantaban a los objetivos que se nos plateaban. Por ejemplo: en la primera iteración decidimos incorporar la idea de Walks en lugar de utilizar la idea de Conjuntos de celdas definidos. Esta idea apresurada que se tomó en un principio nos trajo muchos problemas, ya que si bien la pensado a futuro además de que debiera cumplir con los objetivos, al ir agregando nuevos Juegos al Sistema nos dimos cuenta que la idea de Walk y el modelo en base a la misma no era extensible, y por lo tanto tuvimos que modificar el diseño nuevamente. 
