@@ -48,6 +48,10 @@ A partir de la información obtenida de los archivos, el juego utiliza el Patró
 
 ### Linker
 
+### LinkingTable
+
+### LinkingSymbolTable
+
 
 ## Diseño de la Vista
 
